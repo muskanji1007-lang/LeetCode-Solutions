@@ -12,11 +12,9 @@ public:
             }
 
             while (zeroCount > k) {
-
                 if (nums[left] == 0) {
                     zeroCount--;
                 }
-
                 left++;
             }
             maxLength = max(maxLength, right - left + 1);
