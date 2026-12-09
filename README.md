@@ -180,6 +180,7 @@ LeetCode-Solutions/
 | [0523-continuous-subarray-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0930-binary-subarrays-with-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 ## Sorting
@@ -232,6 +233,7 @@ LeetCode-Solutions/
 | [0344-reverse-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0567-permutation-in-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -273,6 +275,7 @@ LeetCode-Solutions/
 | [0383-ransom-note](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0567-permutation-in-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 ## Trie
 |  |
 | ------- |
@@ -302,6 +305,7 @@ LeetCode-Solutions/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
