@@ -24,7 +24,7 @@ public:
 
             windowSum += cardPoints[i];
             windowSum -= cardPoints[i - windowSize];
-
+        
             minSum = min(minSum, windowSum);
         }
         return totalSum - minSum;
