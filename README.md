@@ -142,6 +142,7 @@ LeetCode-Solutions/
 | [1480-running-sum-of-1d-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1929-concatenation-of-array) |
+| [2090-k-radius-subarray-averages](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
 ## Math
 |  |
 | ------- |
@@ -324,6 +325,7 @@ LeetCode-Solutions/
 | [1248-count-number-of-nice-subarrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2090-k-radius-subarray-averages](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
 ## Monotonic Queue
 |  |
 | ------- |
