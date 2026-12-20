@@ -155,6 +155,7 @@ LeetCode-Solutions/
 | [1248-count-number-of-nice-subarrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1486-xor-operation-in-an-array) |
+| [2235-add-two-integers](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 ## Hash Table
 |  |
 | ------- |
