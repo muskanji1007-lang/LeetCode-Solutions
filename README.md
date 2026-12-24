@@ -145,6 +145,7 @@ LeetCode-Solutions/
 | [1929-concatenation-of-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2090-k-radius-subarray-averages](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Math
 |  |
 | ------- |
@@ -290,6 +291,7 @@ LeetCode-Solutions/
 | [0451-sort-characters-by-frequency](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Trie
 |  |
 | ------- |
