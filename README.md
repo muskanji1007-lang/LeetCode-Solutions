@@ -143,6 +143,7 @@ LeetCode-Solutions/
 | [1470-shuffle-the-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2090-k-radius-subarray-averages](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
@@ -230,6 +231,7 @@ LeetCode-Solutions/
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [1920-build-array-from-permutation](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
