@@ -151,6 +151,7 @@ LeetCode-Solutions/
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2090-k-radius-subarray-averages](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -195,6 +196,7 @@ LeetCode-Solutions/
 | [0930-binary-subarrays-with-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
