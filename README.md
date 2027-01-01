@@ -146,6 +146,7 @@ LeetCode-Solutions/
 | [1470-shuffle-the-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1672-richest-customer-wealth) |
+| [1748-sum-of-unique-elements](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/main/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -196,6 +197,7 @@ LeetCode-Solutions/
 | [0930-binary-subarrays-with-sum](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [1748-sum-of-unique-elements](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Sorting
 |  |
@@ -269,6 +271,7 @@ LeetCode-Solutions/
 | [0383-ransom-note](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [1748-sum-of-unique-elements](https://github.com/muskanji1007-lang/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
